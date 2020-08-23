@@ -8,3 +8,4 @@
 
 ## NPC
 - The NPC script references an "NPCData" Scriptable Object. The default is "Prototype NPC" (found in the Scriptable Objects folder), but you can create new ones with new input parameters (move speed, wander distance, etc) by right clicking > Create > Every Day Heroes > NPC. Then make sure your NPC script references that new data object.
+- Make sure any scene an NPC needs to be running around in has a [navigation mesh](https://github.com/Pupcheco/Every_Day_Heroes/wiki/Setting-up-the-Navigation-Mesh).
