@@ -5,6 +5,9 @@
 - To enable NPC followers:
   - Set Player object's tag to "Player."
   - Add an empty child object called "FollowTarget" to the player, and place it one or two meters behind the player object (for the NPCs to follow).
+- Adjusting Player Jump
+  - Make sure to add the `Ground` tag to all objects that the player should be able to jump on
+  - Change the `Jump Force` attribute to account for the player's mass and the general strength of the jump
 
 ## NPC
 - The NPC script references an "NPCData" Scriptable Object. The default is "Prototype NPC" (found in the Scriptable Objects folder), but you can create new ones with new input parameters (move speed, wander distance, etc) by right clicking > Create > Every Day Heroes > NPC. Then make sure your NPC script references that new data object.
